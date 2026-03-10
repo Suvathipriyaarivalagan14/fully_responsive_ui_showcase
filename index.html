@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/fully_responsive_ui_showcase/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Fully Responsive UI Showcase — mobile-first React UI patterns with breakpoints, adaptive layout, and smooth transitions."
+    />
+    <script>
+      ;(() => {
+        try {
+          const saved = localStorage.getItem('frus_theme')
+          const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+          const theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light'
+          document.documentElement.setAttribute('data-theme', theme)
+        } catch {}
+      })()
+    </script>
+    <title>Fully Responsive UI Showcase</title>
+    <script type="module" crossorigin src="/fully_responsive_ui_showcase/assets/index-DieI88RM.js"></script>
+    <link rel="stylesheet" crossorigin href="/fully_responsive_ui_showcase/assets/index-BnClWQra.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
