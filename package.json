@@ -1,4 +1,10 @@
 {
+  "scripts": {
+    "dev": "npm --prefix fully-responsive-ui-showcase run dev",
+    "build": "npm --prefix fully-responsive-ui-showcase run build",
+    "predeploy": "npm --prefix fully-responsive-ui-showcase run predeploy",
+    "deploy": "npm --prefix fully-responsive-ui-showcase run deploy"
+  },
   "devDependencies": {
     "gh-pages": "^6.3.0"
   }
